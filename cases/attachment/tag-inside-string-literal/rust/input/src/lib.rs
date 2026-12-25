@@ -6,7 +6,7 @@ mod tests {
         assert!(true);
     }
 
-    #[ignore = "// TC-002: not a tag"]
+    #[should_panic(expected = "// TC-002: not a tag")]
     #[test]
     fn carries_an_example() {
         assert!(true);
