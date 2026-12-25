@@ -17,7 +17,7 @@ tags:
 - binding
 comment: >-
   COMMENT-SHAPED TEXT INSIDE A STRING LITERAL on a test's own declaration line: a pytest
-  `skip(reason=...)` decorator, a vitest title, a Rust `#[ignore = "..."]` attribute (CR-215,
+  `xfail(reason=...)` decorator, a vitest title, a Rust `#[doc = "..."]` attribute (CR-215,
   FR-051-AC-24). A declaration line belongs to the annotation block the advisory reads, so only
   the string mask stands between this text and a `trace-id-outside-marker` finding. The mask is
   language-neutral: it blanks a string's contents and keeps comments. The row stays unbacked:

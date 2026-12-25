@@ -9,6 +9,6 @@ def test_real():
 
 
 @pytest.mark.trace("TC-002")
-@pytest.mark.skip(reason="an ordinary reason")
+@pytest.mark.xfail(reason="an ordinary reason")
 def test_carries_an_example():
     assert True

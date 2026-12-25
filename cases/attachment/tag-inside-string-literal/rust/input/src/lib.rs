@@ -6,7 +6,7 @@ mod tests {
         assert!(true);
     }
 
-    #[ignore = "// TC-002: not a tag"]
+    #[doc = "// TC-002: not a tag"]
     #[test]
     fn carries_an_example() {
         assert!(true);

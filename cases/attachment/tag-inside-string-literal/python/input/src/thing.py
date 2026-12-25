@@ -8,6 +8,6 @@ def test_real():
     assert True
 
 
-@pytest.mark.skip(reason="# TC-002: not a tag")
+@pytest.mark.xfail(reason="# TC-002: not a tag")
 def test_carries_an_example():
     assert True
